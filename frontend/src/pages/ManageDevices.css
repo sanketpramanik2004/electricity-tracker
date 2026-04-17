@@ -1,0 +1,247 @@
+.operations-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.overview-card {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(11, 18, 32, 0.98));
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 6px;
+}
+
+.overview-card span,
+.field span,
+.helper-text,
+.data-row span,
+.row-meta {
+  color: #94a3b8;
+}
+
+.overview-card strong {
+  font-size: 1.45rem;
+  color: #f8fafc;
+  font-weight: 700;
+}
+
+.overview-card small {
+  color: #94a3b8;
+  font-size: 0.78rem;
+}
+
+.operations-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.form-panel,
+.data-panel {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.panel-wide {
+  grid-column: span 2;
+}
+
+.field,
+.field-pair {
+  display: grid;
+  gap: 6px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 38px;
+  box-sizing: border-box;
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 7px;
+  padding: 0 12px;
+  color: #f8fafc;
+  font-size: 0.875rem;
+  transition: border-color 0.15s;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: 2px solid rgba(61, 217, 183, 0.35);
+  border-color: rgba(61, 217, 183, 0.45);
+}
+
+.field-pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #cbd5e1;
+}
+
+.toggle-row input {
+  accent-color: #3dd9b7;
+}
+
+.helper-text {
+  margin: -4px 0 0;
+  font-size: 0.92rem;
+}
+
+.data-list {
+  display: grid;
+  gap: 8px;
+}
+
+.mapping-list {
+  display: grid;
+  gap: 8px;
+}
+
+.mapping-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.5);
+  padding: 10px 12px;
+}
+
+.mapping-row strong {
+  color: #f8fafc;
+  font-size: 1.05rem;
+}
+
+.mapping-row span,
+.mapping-row small {
+  display: block;
+}
+
+.mapping-row small {
+  margin-top: 5px;
+  color: #94a3b8;
+}
+
+.data-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.data-row strong,
+.device-table-row strong {
+  color: #f8fafc;
+}
+
+.data-row span {
+  display: block;
+  margin-top: 5px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.device-table {
+  min-width: 760px;
+}
+
+.device-table-head,
+.device-table-row {
+  display: grid;
+  grid-template-columns: 70px minmax(180px, 1.2fr) minmax(140px, 1fr) minmax(140px, 1fr) 120px 72px;
+  gap: 12px;
+  align-items: center;
+}
+
+.device-table-head {
+  padding: 0 0 12px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #94a3b8;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.device-table-row {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #cbd5e1;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(241, 94, 140, 0.14);
+  color: #ff91b4;
+  border: 1px solid rgba(241, 94, 140, 0.28);
+}
+
+.status-pill.active {
+  background: rgba(61, 217, 183, 0.14);
+  color: #67f0cc;
+  border-color: rgba(61, 217, 183, 0.24);
+}
+
+.icon-button {
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  background: rgba(15, 23, 42, 0.82);
+  color: #e2e8f0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.icon-button svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}
+
+.icon-button.danger {
+  color: #ff91b4;
+  border-color: rgba(241, 94, 140, 0.28);
+}
+
+@media (max-width: 1180px) {
+  .operations-overview,
+  .operations-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .operations-overview,
+  .operations-grid,
+  .field-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-wide {
+    grid-column: auto;
+  }
+
+  .data-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,32 @@
+# ─── Node / React ────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+.npm
+
+# ─── Spring Boot / Maven ─────────────────────────────────────
+electricity/target/
+electricity/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# ─── Secrets — NEVER commit real credentials ─────────────────
+electricity/src/main/resources/application.properties
+# Use application.properties.example as a template instead
+
+# ─── IDE ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.DS_Store
+Thumbs.db
+
+# ─── Logs ────────────────────────────────────────────────────
+*.log
+logs/

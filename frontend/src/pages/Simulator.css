@@ -1,0 +1,142 @@
+.simulator-overview {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.simulator-overview .overview-card {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.96), rgba(11, 18, 32, 0.98));
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 6px;
+}
+
+.simulator-overview .overview-card span {
+  color: #94a3b8;
+}
+
+.simulator-overview .overview-card strong {
+  color: #f8fafc;
+  font-size: 1.45rem;
+  font-weight: 700;
+}
+
+.simulator-overview .overview-card small {
+  color: #94a3b8;
+  font-size: 0.78rem;
+}
+
+.simulator-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+  gap: 12px;
+}
+
+.simulator-panel,
+.simulator-side,
+.queue-panel {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.panel-span-full {
+  grid-column: 1 / -1;
+}
+
+.flow-list {
+  display: grid;
+  gap: 10px;
+}
+
+.flow-step {
+  border: 1px solid rgba(148, 163, 184, 0.1);
+  border-radius: 7px;
+  background: rgba(15, 23, 42, 0.5);
+  padding: 12px 14px;
+}
+
+.flow-step strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 0.875rem;
+  margin-bottom: 5px;
+}
+
+.flow-step p {
+  margin: 0;
+  color: #94a3b8;
+  line-height: 1.5;
+  font-size: 0.8125rem;
+}
+
+.device-table {
+  min-width: 700px;
+}
+
+.device-table-head,
+.device-table-row {
+  display: grid;
+  grid-template-columns: 70px minmax(180px, 1.2fr) minmax(140px, 1fr) minmax(140px, 1fr) 120px;
+  gap: 12px;
+  align-items: center;
+}
+
+.device-table-head {
+  padding: 0 0 12px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #94a3b8;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+.device-table-row {
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #cbd5e1;
+}
+
+.device-table-row strong {
+  color: #f8fafc;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(241, 94, 140, 0.14);
+  color: #ff91b4;
+  border: 1px solid rgba(241, 94, 140, 0.28);
+}
+
+.status-pill.active {
+  background: rgba(61, 217, 183, 0.14);
+  color: #67f0cc;
+  border-color: rgba(61, 217, 183, 0.24);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+@media (max-width: 1180px) {
+  .simulator-overview {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .simulator-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  .simulator-overview {
+    grid-template-columns: 1fr;
+  }
+}
